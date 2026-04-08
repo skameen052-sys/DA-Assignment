@@ -1,0 +1,19 @@
+# 1. Minutes to readable format
+def convert_minutes(minutes):
+    hrs = minutes // 60
+    mins = minutes % 60
+    return f"{hrs} hrs {mins} minutes"
+
+print(convert_minutes(130))
+print(convert_minutes(110))
+
+
+# 2. Remove duplicates from string
+def unique_string(s):
+    result = ""
+    for char in s:
+        if char not in result:
+            result += char
+    return result
+
+print(unique_string("programming"))

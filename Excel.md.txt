@@ -1,0 +1,8 @@
+1. Use VLOOKUP or INDEX MATCH:
+=VLOOKUP(cms_id, ticket_table, column_number, FALSE)
+
+2. Count same day:
+Use IF + COUNTIFS
+
+3. Same hour:
+Use HOUR() function + COUNTIFS
